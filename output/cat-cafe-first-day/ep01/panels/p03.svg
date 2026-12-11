@@ -1,0 +1,289 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1400" viewBox="0 0 800 1400" font-family="Apple SD Gothic Neo, Noto Sans KR, Malgun Gothic, sans-serif">
+  <defs>
+    <clipPath id="p03-headclip"><ellipse cx="100" cy="112" rx="76" ry="72" /></clipPath>
+    <clipPath id="p03-upper"><rect x="0" y="0" width="800" height="760" /></clipPath>
+  <symbol id="chr-dubu-head-front" viewBox="0 0 200 200">
+  <g stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M36,86 L36,24 L86,54 Z" fill="#FBFAF6" />
+    <path d="M164,86 L164,24 L114,54 Z" fill="#FBFAF6" />
+    <path d="M44,74 L44,38 L74,56 Z" fill="#F7B6C6" stroke="none" />
+    <path d="M156,74 L156,38 L126,56 Z" fill="#F7B6C6" stroke="none" />
+    <path d="M100,48 C150,48 182,80 184,112 L194,122 L184,130 L190,142 L178,146 C166,170 136,180 100,180 C64,180 34,170 22,146 L10,142 L16,130 L6,122 L16,112 C18,80 50,48 100,48 Z" fill="#FBFAF6" />
+    <ellipse cx="100" cy="146" rx="34" ry="20" fill="#EEE8DE" stroke="none" />
+  </g>
+</symbol>
+
+<symbol id="chr-dubu-body-stand" viewBox="0 0 200 400">
+  <g stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M168,172 C188,176 186,206 156,208 L120,208" fill="none" stroke-width="26" />
+    <path d="M168,172 C188,176 186,206 156,208 L120,208" fill="none" stroke="#FBFAF6" stroke-width="18" />
+    <path d="M52,6 C12,36 2,140 18,188 C28,214 172,214 182,188 C198,140 188,36 148,6 Z" fill="#FBFAF6" />
+    <ellipse cx="100" cy="120" rx="50" ry="66" fill="#EEE8DE" stroke="none" />
+    <path d="M60,170 Q60,152 80,150" fill="none" stroke-width="3" /><path d="M140,170 Q140,152 120,150" fill="none" stroke-width="3" />
+    <ellipse cx="76" cy="204" rx="22" ry="12" fill="#FBFAF6" />
+    <ellipse cx="124" cy="204" rx="22" ry="12" fill="#FBFAF6" />
+    <path d="M70,198 L70,210 M80,198 L80,210 M118,198 L118,210 M128,198 L128,210" stroke-width="2.5" />
+    
+    <path d="M46,12 Q100,40 154,12" fill="none" stroke-width="14" />
+    <path d="M46,12 Q100,40 154,12" fill="none" stroke="#C62B35" stroke-width="8" />
+    <circle cx="100" cy="40" r="13" fill="#E5383B" stroke-width="3.5" />
+    <path d="M88,40 L112,40 M100,40 L100,52" stroke-width="3" />
+    <circle cx="95" cy="34" r="3.5" fill="#FFFFFF" stroke="none" />
+  </g>
+</symbol>
+
+
+<symbol id="chr-mansu-head-front" viewBox="0 0 200 200">
+  <g stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    
+    <path d="M42,68 L38,6 L88,42 Z" fill="#FF8FB1" />
+    <path d="M158,68 L162,6 L112,42 Z" fill="#FF8FB1" />
+    <path d="M50,58 L48,22 L76,44 Z" fill="#FFD3E2" stroke="none" />
+    <path d="M150,58 L152,22 L124,44 Z" fill="#FFD3E2" stroke="none" />
+    
+    <circle cx="26" cy="122" r="13" fill="#F6C9A6" />
+    <circle cx="174" cy="122" r="13" fill="#F6C9A6" />
+    
+    <ellipse cx="100" cy="112" rx="76" ry="72" fill="#F6C9A6" />
+    
+    <path d="M28,92 C22,108 24,126 32,138 C36,124 38,110 40,98 Z" fill="#6E6259" />
+    <path d="M172,92 C178,108 176,126 168,138 C164,124 162,110 160,98 Z" fill="#6E6259" />
+    
+    <ellipse cx="78" cy="66" rx="14" ry="6" transform="rotate(-20 78 66)" fill="#FFFFFF" opacity="0.6" stroke="none" />
+    
+    <path d="M28,96 C34,44 166,44 172,96" fill="none" stroke-width="15" />
+    <path d="M28,96 C34,44 166,44 172,96" fill="none" stroke="#FF8FB1" stroke-width="8" />
+    
+    <path d="M100,142 C88,134 70,134 60,146 C54,152 46,150 42,142 C44,160 64,166 78,158 C88,154 96,152 100,150 C104,152 112,154 122,158 C136,166 156,160 158,142 C154,150 146,152 140,146 C130,134 112,134 100,142 Z" fill="#2E2420" stroke-width="3" />
+  </g>
+</symbol>
+
+<symbol id="fx-sparkle" viewBox="0 0 60 60">
+  <path d="M30,2 Q34,26 58,30 Q34,34 30,58 Q26,34 2,30 Q26,26 30,2 Z" fill="#FFE27A" stroke="#E8B92A" stroke-width="2.5" stroke-linejoin="round" />
+</symbol>
+
+<symbol id="prop-wall-clock" viewBox="0 0 120 120">
+  <g stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round">
+    <path d="M24,34 L20,4 L48,22 Z M96,34 L100,4 L72,22 Z" fill="#6FCFB8" />
+    <circle cx="60" cy="64" r="50" fill="#6FCFB8" />
+    <circle cx="60" cy="64" r="40" fill="#FFFDF6" />
+    <g stroke-width="4" stroke-linecap="round"><path d="M60,28 L60,34 M60,94 L60,100 M24,64 L30,64 M90,64 L96,64" /></g>
+    <circle cx="60" cy="64" r="4" fill="#3B2F2F" />
+  </g>
+</symbol>
+
+<symbol id="chr-dubu-face-neutral" viewBox="0 0 200 200">
+  <g stroke="#3B2F2F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M54,110 Q68,128 82,110 Z" fill="#8EC5E8" stroke="none" />
+    <path d="M118,110 Q132,128 146,110 Z" fill="#8EC5E8" stroke="none" />
+    <path d="M68,111 L68,121" stroke="#26262F" stroke-width="4" /><path d="M132,111 L132,121" stroke="#26262F" stroke-width="4" />
+    <path d="M50,108 L86,111" stroke-width="5.5" /><path d="M114,111 L150,108" stroke-width="5.5" />
+    <path d="M91,128 L109,128 L100,137 Z" fill="#F59AB0" stroke-width="3" />
+    <path d="M100,137 L100,142 M88,142 Q94,150 100,142 Q106,150 112,142" stroke-width="3.5" />
+    <g stroke-width="2.5"><path d="M44,130 L4,122" /><path d="M44,138 L2,140" /><path d="M46,146 L8,158" />
+    <path d="M156,130 L196,122" /><path d="M156,138 L198,140" /><path d="M154,146 L192,158" /></g>
+  </g>
+</symbol>
+
+</defs>
+
+  <g id="bg">
+    
+    <rect x="0" y="0" width="800" height="940" fill="#FFF3DC" />
+    
+    <path d="M0,0 L800,0 L800,34 Q400,58 0,34 Z" fill="#EBD9B8" stroke="#7A6A5E" stroke-width="2.5" stroke-linejoin="round" />
+    
+    <rect x="0" y="862" width="800" height="78" fill="#F3E2C3" />
+    <path d="M0,862 L800,862" stroke="#7A6A5E" stroke-width="2.5" />
+    
+    <g stroke="#7A6A5E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M72,140 L252,150 L270,560 L40,560 Z" fill="#BFE6F5" />
+      <path d="M48,520 L48,430 L100,430 L100,390 L150,390 L150,450 L210,450 L210,410 L262,410 L266,520 Z" fill="#D7DCE3" stroke="none" />
+      <path d="M72,140 L252,150 L270,560 L40,560 Z" fill="none" stroke-width="10" stroke="#E6D2A8" />
+      <path d="M72,140 L252,150 L270,560 L40,560 Z" fill="none" />
+      <path d="M162,145 L155,560 M56,350 L261,355" stroke="#E6D2A8" stroke-width="8" />
+      <path d="M30,560 L280,560 L284,578 L26,578 Z" fill="#E6D2A8" />
+    </g>
+    
+    <g transform="translate(640,120)">
+      <use href="#prop-wall-clock" width="110" height="110" />
+      <g stroke="#3B2F2F" stroke-linecap="round">
+        <path d="M55,59 L37,48" stroke-width="5" />
+        <path d="M55,59 L55,30" stroke-width="3.5" />
+      </g>
+    </g>
+    
+    <rect x="0" y="940" width="800" height="460" fill="#E8C9A0" />
+    <g stroke="#C9A77C" stroke-width="2.5" stroke-linecap="round">
+      <path d="M-500,940 L-1400,1400" />
+      <path d="M-390,940 L-1180,1400" />
+      <path d="M-280,940 L-960,1400" />
+      <path d="M-170,940 L-740,1400" />
+      <path d="M-60,940 L-520,1400" />
+      <path d="M50,940 L-300,1400" />
+      <path d="M160,940 L-80,1400" />
+      <path d="M270,940 L140,1400" />
+      <path d="M380,940 L360,1400" />
+      <path d="M490,940 L580,1400" />
+      <path d="M600,940 L800,1400" />
+      <path d="M710,940 L1020,1400" />
+      <path d="M820,940 L1240,1400" />
+      <path d="M930,940 L1460,1400" />
+      <path d="M1040,940 L1680,1400" />
+      <path d="M1150,940 L1900,1400" />
+      <path d="M1260,940 L2120,1400" />
+      <path d="M1370,940 L2340,1400" />
+    </g>
+    <path d="M0,940 L800,940" stroke="#7A6A5E" stroke-width="2.5" />
+    
+    <g fill="#FFF6C8" opacity="0.5">
+      <path d="M72,140 L160,145 L560,940 L330,940 Z" />
+      <path d="M170,146 L252,150 L800,860 L800,940 L620,940 Z" />
+    </g>
+  </g>
+
+  <g id="mid">
+    
+    <g fill="#FFFBE6">
+      <circle cx="400" cy="330" r="300" opacity="0.55" />
+      <circle cx="400" cy="330" r="240" opacity="0.7" />
+    </g>
+    
+    <g stroke="#3B2F2F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M368,690 L432,690 L472,1400 L328,1400 Z" fill="#E6D2A8" />
+      <g stroke="#C9AE7A" stroke-width="3.5" fill="none">
+        <path d="M371,740 L433,752" /><path d="M369,800 L437,814" /><path d="M366,865 L440,880" />
+        <path d="M362,935 L444,952" /><path d="M358,1010 L448,1028" /><path d="M354,1090 L453,1110" />
+        <path d="M349,1175 L458,1198" /><path d="M344,1265 L463,1290" /><path d="M339,1355 L468,1382" />
+      </g>
+      
+      <path d="M636,892 L664,892 L672,1340 L644,1340 Z" fill="#E6D2A8" stroke-width="4" />
+      <path d="M438,862 L690,862 Q700,862 700,872 L700,882 Q700,892 690,892 L440,892 Z" fill="#A97B58" stroke-width="4" />
+      <path d="M560,892 L560,960" stroke="#7A6A5E" stroke-width="3" />
+      <circle cx="560" cy="976" r="16" fill="#FF8FB1" stroke-width="4" />
+      
+      <rect x="196" y="650" width="408" height="18" rx="9" fill="#F2E6D0" />
+      <path d="M180,668 L620,668 L620,694 Q400,742 180,694 Z" fill="#A97B58" />
+      <path d="M200,700 Q400,738 600,700" fill="none" stroke="#8A6246" stroke-width="3" />
+    </g>
+  </g>
+
+  <g id="chars">
+    
+    <g id="dubu">
+      <use href="#chr-dubu-body-stand" x="240" y="322" width="320" height="640" />
+      <use href="#chr-dubu-head-front" x="240" y="50" width="320" height="320" />
+      <use href="#chr-dubu-face-neutral" x="240" y="50" width="320" height="320" />
+    </g>
+
+    
+    <g id="mansu">
+      
+      <path d="M548,1400 C552,1356 590,1322 650,1318 L780,1318 C820,1322 840,1360 840,1400 Z" fill="#3D5A80" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round" />
+      
+      <path d="M640,1326 Q690,1360 742,1326" fill="none" stroke="#3B2F2F" stroke-width="14" stroke-linecap="round" />
+      <path d="M640,1326 Q690,1360 742,1326" fill="none" stroke="#6FCFB8" stroke-width="8" stroke-linecap="round" />
+      
+      <path d="M610,1392 Q528,1336 516,1176" fill="none" stroke="#3B2F2F" stroke-width="60" stroke-linecap="round" />
+      <path d="M610,1392 Q528,1336 516,1176" fill="none" stroke="#3D5A80" stroke-width="48" stroke-linecap="round" />
+      <path d="M494,1222 Q518,1232 540,1222" fill="none" stroke="#3B2F2F" stroke-width="5" stroke-linecap="round" />
+      <path d="M504,1124 L486,1082" stroke="#3B2F2F" stroke-width="26" stroke-linecap="round" />
+      <path d="M504,1124 L486,1082" stroke="#F6C9A6" stroke-width="16" stroke-linecap="round" />
+      <circle cx="514" cy="1150" r="31" fill="#F6C9A6" stroke="#3B2F2F" stroke-width="6" />
+      <path d="M494,1150 Q514,1142 534,1150 M496,1164 Q514,1158 532,1164" fill="none" stroke="#3B2F2F" stroke-width="3.5" stroke-linecap="round" />
+      
+      <rect x="660" y="1290" width="64" height="44" fill="#F6C9A6" stroke="#3B2F2F" stroke-width="6" />
+      
+      <g transform="translate(540,1070) scale(1.5)">
+        <use href="#chr-mansu-head-front" width="200" height="200" />
+        <g clip-path="url(#p03-headclip)">
+          
+          <path d="M30,128 L170,128 L170,172 L30,172 Z" fill="#F6C9A6" />
+          <path d="M20,150 C50,138 150,138 180,150 L190,200 L10,200 Z" fill="#6E6259" />
+          <path d="M70,150 Q74,162 70,176 M100,146 Q102,160 100,178 M130,150 Q126,162 130,176" fill="none" stroke="#5A4F47" stroke-width="3" stroke-linecap="round" />
+        </g>
+        <path d="M20,150 C50,138 150,138 180,150" fill="none" stroke="#3B2F2F" stroke-width="3" stroke-linecap="round" clip-path="url(#p03-headclip)" />
+        <ellipse cx="100" cy="112" rx="76" ry="72" fill="none" stroke="#3B2F2F" stroke-width="4" />
+      </g>
+    </g>
+  </g>
+
+  <g id="fx">
+    <g clip-path="url(#p03-upper)" stroke="#3B2F2F" opacity="0.6" stroke-linecap="round">
+      <path d="M733,334 L1300,324" stroke-width="2.5" />
+      <path d="M726,382 L1293,454" stroke-width="4" />
+      <path d="M697,390 L1288,489" stroke-width="3" />
+      <path d="M702,426 L1266,587" stroke-width="3" />
+      <path d="M707,468 L1231,687" stroke-width="3" />
+      <path d="M119,466 L-421,708" stroke-width="2" />
+      <path d="M76,444 L-457,616" stroke-width="2.5" />
+      <path d="M57,410 L-482,520" stroke-width="4" />
+      <path d="M67,376 L-495,438" stroke-width="4" />
+      <path d="M80,346 L-500,357" stroke-width="1.5" />
+      <path d="M43,296 L-493,230" stroke-width="2" />
+      <path d="M87,273 L-480,152" stroke-width="4" />
+      <path d="M83,234 L-454,55" stroke-width="2" />
+      <path d="M69,199 L-428,-12" stroke-width="2.5" />
+      <path d="M130,201 L-400,-72" stroke-width="3" />
+      <path d="M105,155 L-362,-138" stroke-width="3" />
+      <path d="M173,143 L-280,-250" stroke-width="3" />
+      <path d="M156,86 L-224,-308" stroke-width="1.5" />
+      <path d="M183,71 L-166,-360" stroke-width="3" />
+      <path d="M226,71 L-89,-416" stroke-width="2.5" />
+      <path d="M230,23 L-24,-454" stroke-width="2.5" />
+      <path d="M273,61 L27,-479" stroke-width="4" />
+      <path d="M300,45 L111,-512" stroke-width="3" />
+      <path d="M334,31 L212,-540" stroke-width="1.5" />
+      <path d="M379,20 L342,-558" stroke-width="2.5" />
+      <path d="M411,-14 L429,-560" stroke-width="3" />
+      <path d="M432,-11 L481,-556" stroke-width="3" />
+      <path d="M469,11 L584,-541" stroke-width="4" />
+      <path d="M494,-6 L637,-528" stroke-width="4" />
+      <path d="M524,26 L731,-497" stroke-width="2" />
+      <path d="M562,57 L848,-440" stroke-width="2.5" />
+      <path d="M585,63 L901,-408" stroke-width="1.5" />
+      <path d="M633,67 L985,-344" stroke-width="2.5" />
+      <path d="M630,94 L1015,-317" stroke-width="2" />
+      <path d="M654,118 L1078,-252" stroke-width="3" />
+      <path d="M693,140 L1143,-168" stroke-width="4" />
+      <path d="M706,182 L1200,-73" stroke-width="1.5" />
+      <path d="M731,205 L1234,1" stroke-width="1.5" />
+      <path d="M704,258 L1269,107" stroke-width="3" />
+      <path d="M729,270 L1280,152" stroke-width="2" />
+      <path d="M717,306 L1295,243" stroke-width="2.5" />
+    </g>
+    
+    <use href="#fx-sparkle" x="420" y="352" width="44" height="44" />
+    <use href="#fx-sparkle" x="372" y="396" width="24" height="24" />
+    
+    <g stroke="#FFD23F" stroke-width="5" stroke-linecap="round">
+      <path d="M232,130 L212,116" /><path d="M226,180 L202,176" />
+      <path d="M568,130 L588,116" /><path d="M574,180 L598,176" />
+    </g>
+  </g>
+
+  <g id="lettering">
+    
+    <g>
+      <path d="M296,818 L392,890 L268,842 Z" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="3" stroke-linejoin="round" />
+      <ellipse cx="180" cy="780" rx="150" ry="80" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="3" />
+      <path d="M276,822 L270,838 L292,820 Z" fill="#FFFFFF" />
+      <text x="180" y="746" font-size="27" fill="#1E1E1E" text-anchor="middle">
+        <tspan x="180">그런데 말이야,</tspan>
+        <tspan x="180" dy="1.3em">진짜 면접관은</tspan>
+        <tspan x="180" dy="1.3em">저쪽이야.</tspan>
+      </text>
+    </g>
+    
+    <g>
+      <path d="M300,1030 L452,1100 L266,1050 Z" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="3" stroke-linejoin="round" />
+      <ellipse cx="180" cy="982" rx="162" ry="82" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="3" />
+      <path d="M272,1040 L268,1046 L296,1034 Z" fill="#FFFFFF" />
+      <text x="180" y="948" font-size="27" fill="#1E1E1E" text-anchor="middle">
+        <tspan x="180">두부한테 인정받아야</tspan>
+        <tspan x="180" dy="1.3em">정식 직원이</tspan>
+        <tspan x="180" dy="1.3em">되는 거지.</tspan>
+      </text>
+    </g>
+  </g>
+</svg>

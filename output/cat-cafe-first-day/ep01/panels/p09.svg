@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="700" viewBox="0 0 800 700" font-family="Apple SD Gothic Neo, Noto Sans KR, Malgun Gothic, sans-serif">
+  
+  <defs><symbol id="chr-haru-head-front" viewBox="0 0 200 200">
+  <g stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    
+    <path d="M124,40 C140,10 186,8 192,44 C196,72 188,98 172,116 C176,86 168,62 148,52 Z" fill="#26262F" />
+    
+    <circle cx="100" cy="102" r="74" fill="#26262F" />
+    
+    <circle cx="31" cy="120" r="12" fill="#FFE1CA" />
+    <circle cx="169" cy="120" r="12" fill="#FFE1CA" />
+    
+    <circle cx="100" cy="110" r="70" fill="#FFE1CA" />
+    
+    <path d="M28,110 C24,56 60,26 100,26 C140,26 176,56 172,110 C166,96 160,88 152,82 L140,88 L128,70 L114,84 L100,68 L86,84 L72,70 L60,84 L48,80 C40,88 32,98 28,110 Z" fill="#26262F" />
+    
+    <path d="M66,42 Q86,32 108,36" fill="none" stroke="#5A5A6E" stroke-width="5" />
+    
+    <ellipse cx="132" cy="38" rx="14" ry="10" transform="rotate(-35 132 38)" fill="#FFD23F" />
+  </g>
+</symbol>
+
+
+<symbol id="fx-tear-stream" viewBox="0 0 40 120">
+  <path d="M12,4 Q4,60 10,116 L30,116 Q24,60 28,4 Z" fill="#8FD3FF" stroke="#4A90C2" stroke-width="3" stroke-linejoin="round" />
+</symbol>
+
+<symbol id="chr-haru-face-sad" viewBox="0 0 200 200">
+  <g stroke="#26262F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M58,100 Q72,98 84,88" /><path d="M116,88 Q128,98 142,100" />
+    <ellipse cx="72" cy="124" rx="10" ry="12" fill="#26262F" stroke="none" />
+    <ellipse cx="128" cy="124" rx="10" ry="12" fill="#26262F" stroke="none" />
+    <circle cx="75" cy="119" r="3.5" fill="#FFFFFF" stroke="none" /><circle cx="131" cy="119" r="3.5" fill="#FFFFFF" stroke="none" />
+    <path d="M62,132 Q72,136 82,132" stroke="#8FD3FF" stroke-width="3" /><path d="M118,132 Q128,136 138,132" stroke="#8FD3FF" stroke-width="3" />
+    <path d="M62,138 Q54,152 60,160 Q68,156 64,138 Z" fill="#8FD3FF" stroke="#4A90C2" stroke-width="2" />
+    <path d="M88,160 Q100,148 112,160" stroke="#3B2F2F" stroke-width="3.5" />
+  </g>
+</symbol>
+
+<symbol id="chr-haru-body-stand" viewBox="0 0 200 400">
+  <g stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    
+    <rect x="72" y="126" width="24" height="80" rx="6" fill="#3E4A6B" />
+    <rect x="104" y="126" width="24" height="80" rx="6" fill="#3E4A6B" />
+    <path d="M64,214 Q64,198 82,198 L96,198 L96,216 Z" fill="#FFFFFF" />
+    <path d="M136,214 Q136,198 118,198 L104,198 L104,216 Z" fill="#FFFFFF" />
+    
+    <path d="M64,30 L50,110" stroke-width="22" /><path d="M64,30 L50,110" stroke="#FFE1CA" stroke-width="14" />
+    <path d="M136,30 L150,110" stroke-width="22" /><path d="M136,30 L150,110" stroke="#FFE1CA" stroke-width="14" />
+    
+    <rect x="90" y="-6" width="20" height="24" fill="#FFE1CA" />
+    
+    <path d="M62,14 L86,8 Q100,22 114,8 L138,14 L156,54 L138,62 L136,130 L64,130 L62,62 L44,54 Z" fill="#FAFAFA" />
+    
+    <path d="M78,36 L122,36 L124,94 L142,98 L140,158 L60,158 L58,98 L76,94 Z" fill="#6FCFB8" />
+    <path d="M80,36 L88,10 M120,36 L112,10" stroke="#6FCFB8" stroke-width="5" />
+    <path d="M58,98 L142,98" stroke="#3E9C86" stroke-width="5" />
+    <rect x="84" y="112" width="32" height="24" rx="5" fill="#4FB59C" />
+    <g fill="#FFFFFF" stroke="none"><circle cx="100" cy="127" r="5" /><circle cx="92" cy="119" r="2.6" /><circle cx="98" cy="116" r="2.6" /><circle cx="104" cy="116" r="2.6" /><circle cx="109" cy="119" r="2.6" /></g>
+  </g>
+</symbol>
+
+
+</defs><g id="bg">
+    <rect id="p09-base" x="0" y="0" width="800" height="700" fill="#C9CBD8" />
+    
+    <g id="p09-gloom-lines" stroke="#7E8299" stroke-linecap="round" fill="none" opacity="0.55">
+      <path d="M40,0 L40,300" stroke-width="4" /><path d="M78,0 L78,190" stroke-width="2.5" />
+      <path d="M116,0 L116,250" stroke-width="3.5" /><path d="M154,0 L154,120" stroke-width="2" />
+      <path d="M210,0 L210,80" stroke-width="3" /><path d="M262,0 L262,60" stroke-width="2" />
+      <path d="M540,0 L540,60" stroke-width="2" /><path d="M592,0 L592,90" stroke-width="3" />
+      <path d="M646,0 L646,140" stroke-width="2" /><path d="M684,0 L684,260" stroke-width="3.5" />
+      <path d="M722,0 L722,180" stroke-width="2.5" /><path d="M760,0 L760,320" stroke-width="4" />
+      <path d="M22,380 L22,560" stroke-width="2.5" /><path d="M60,420 L60,700" stroke-width="3" />
+      <path d="M100,470 L100,640" stroke-width="2" /><path d="M780,380 L780,520" stroke-width="2.5" />
+    </g>
+  </g>
+
+  <g id="mid" />
+
+  <g id="chars">
+    
+    <g id="haru" transform="translate(120,72)">
+      <use href="#chr-haru-body-stand" x="0" y="476" width="560" height="1120" />
+      <use href="#chr-haru-head-front" width="560" height="560" />
+      
+      <g id="p09-bloodshot" transform="scale(2.8)" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="72" cy="123" rx="17" ry="16" fill="#FFFFFF" stroke="#3B2F2F" stroke-width="2.4" />
+        <ellipse cx="128" cy="123" rx="17" ry="16" fill="#FFFFFF" stroke="#3B2F2F" stroke-width="2.4" />
+        <ellipse cx="72" cy="123" rx="14.5" ry="13.5" fill="none" stroke="#FF6F86" stroke-width="2.5" opacity="0.35" />
+        <ellipse cx="128" cy="123" rx="14.5" ry="13.5" fill="none" stroke="#FF6F86" stroke-width="2.5" opacity="0.35" />
+        <g stroke="#E5383B" stroke-width="0.8" fill="none">
+          <path d="M56,118 Q60,119 62,121 M60,119 Q61,116 63,115" />
+          <path d="M57,130 Q60,128 63,129 M60,129 Q60,132 62,134" />
+          <path d="M87,116 Q84,118 82,121 M84,118 Q84,115 82,113" />
+          <path d="M113,118 Q116,119 118,121 M116,119 Q117,116 119,115" />
+          <path d="M143,129 Q140,128 137,130 M140,128 Q141,132 138,134" />
+          <path d="M143,116 Q140,118 138,121 M140,118 Q140,115 138,113" />
+        </g>
+      </g>
+      <use href="#chr-haru-face-sad" width="560" height="560" />
+      
+      <g fill="#FF9AA2" opacity="0.5">
+        <ellipse cx="160" cy="430" rx="30" ry="16" /><ellipse cx="400" cy="430" rx="30" ry="16" />
+      </g>
+    </g>
+  </g>
+
+  <g id="fx">
+    
+    <g transform="translate(294,448) scale(1.4,1.95)"><use href="#fx-tear-stream" width="40" height="120" /></g>
+    <g transform="translate(450,448) scale(1.4,1.95)"><use href="#fx-tear-stream" width="40" height="120" /></g>
+    
+    <g stroke="#3B2F2F" stroke-width="4" stroke-linecap="round" fill="none">
+      <path d="M262,392 Q252,410 262,428" /><path d="M248,386 Q236,410 248,434" />
+      <path d="M538,392 Q548,410 538,428" /><path d="M552,386 Q564,410 552,434" />
+    </g>
+    
+    <g stroke="#3B2F2F" stroke-width="3.5" stroke-linecap="round" fill="none" opacity="0.8">
+      <path d="M170,300 L152,306 M168,330 L146,332 M172,360 L152,366" />
+      <path d="M632,300 L650,306 M634,330 L656,332 M630,360 L650,366" />
+    </g>
+  </g>
+
+  <g id="lettering">
+    
+    <path id="p09-bubble" d="M791.8,628.0 L795.6,636.3 L786.9,643.8 L785.6,652.2 L772.5,658.5 L766.1,666.5 L749.7,671.2 L738.7,678.2 L719.9,680.9 L705.0,686.4 L685.2,687.0 L667.4,690.7 L648.0,689.1 L628.6,690.7 L610.8,687.0 L591.0,686.4 L576.1,680.9 L557.3,678.2 L546.3,671.2 L529.9,666.5 L523.5,658.5 L510.4,652.2 L509.1,643.8 L500.4,636.3 L504.2,628.0 L500.4,619.7 L509.1,612.2 L510.4,603.8 L523.5,597.5 L529.9,589.5 L546.3,584.8 L557.3,577.8 L576.1,575.1 L591.0,569.6 L610.8,569.0 L628.6,565.3 L648.0,566.9 L667.4,565.3 L685.2,569.0 L705.0,569.6 L719.9,575.1 L738.7,577.8 L749.7,584.8 L766.1,589.5 L772.5,597.5 L785.6,603.8 L786.9,612.2 L795.6,619.7 Z" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="3" stroke-linejoin="round" />
+    <polygon points="526,606 550,590 500,556" fill="#FFFFFF" />
+    <polyline points="526,606 500,556 550,590" fill="none" stroke="#1E1E1E" stroke-width="3" stroke-linejoin="round" />
+    <text x="648" y="618" text-anchor="middle" font-size="26" fill="#1E1E1E">
+      <tspan x="648" dy="0">눈이… 눈이</tspan>
+      <tspan x="648" dy="1.3em">너무 건조해….</tspan>
+    </text>
+  </g>
+</svg>

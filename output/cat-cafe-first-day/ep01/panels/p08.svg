@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="900" viewBox="0 0 800 900" font-family="Apple SD Gothic Neo, Noto Sans KR, Malgun Gothic, sans-serif">
+  
+  <defs><symbol id="chr-dubu-body-stand" viewBox="0 0 200 400">
+  <g stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M168,172 C188,176 186,206 156,208 L120,208" fill="none" stroke-width="26" />
+    <path d="M168,172 C188,176 186,206 156,208 L120,208" fill="none" stroke="#FBFAF6" stroke-width="18" />
+    <path d="M52,6 C12,36 2,140 18,188 C28,214 172,214 182,188 C198,140 188,36 148,6 Z" fill="#FBFAF6" />
+    <ellipse cx="100" cy="120" rx="50" ry="66" fill="#EEE8DE" stroke="none" />
+    <path d="M60,170 Q60,152 80,150" fill="none" stroke-width="3" /><path d="M140,170 Q140,152 120,150" fill="none" stroke-width="3" />
+    <ellipse cx="76" cy="204" rx="22" ry="12" fill="#FBFAF6" />
+    <ellipse cx="124" cy="204" rx="22" ry="12" fill="#FBFAF6" />
+    <path d="M70,198 L70,210 M80,198 L80,210 M118,198 L118,210 M128,198 L128,210" stroke-width="2.5" />
+    
+    <path d="M46,12 Q100,40 154,12" fill="none" stroke-width="14" />
+    <path d="M46,12 Q100,40 154,12" fill="none" stroke="#C62B35" stroke-width="8" />
+    <circle cx="100" cy="40" r="13" fill="#E5383B" stroke-width="3.5" />
+    <path d="M88,40 L112,40 M100,40 L100,52" stroke-width="3" />
+    <circle cx="95" cy="34" r="3.5" fill="#FFFFFF" stroke="none" />
+  </g>
+</symbol>
+
+
+<symbol id="chr-dubu-head-side" viewBox="0 0 200 200">
+  <g stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M118,58 L142,10 L164,66 Z" fill="#EEE8DE" />
+    <path d="M62,64 C92,44 150,46 176,78 C194,100 192,126 186,134 L196,142 L184,148 C172,170 140,182 100,182 C80,182 62,176 52,168 C42,160 34,148 34,136 C34,124 40,114 46,106 C48,90 52,76 62,64 Z" fill="#FBFAF6" />
+    <path d="M74,70 L80,16 L120,54 Z" fill="#FBFAF6" />
+    <path d="M82,62 L86,30 L110,54 Z" fill="#F7B6C6" stroke="none" />
+    
+    <path d="M52,104 Q58,118 74,112 L76,104 Z" fill="#8EC5E8" stroke="none" />
+    <path d="M58,106 L60,114" stroke="#26262F" stroke-width="4" />
+    <path d="M48,104 L80,102" stroke-width="5" />
+    <path d="M30,122 L40,118 L42,128 Z" fill="#F59AB0" stroke-width="3" />
+    <path d="M38,140 Q46,146 54,138" fill="none" stroke-width="3" />
+    <g stroke-width="2.5"><path d="M56,128 L8,120" /><path d="M58,136 L6,138" /><path d="M58,144 L12,156" /></g>
+  </g>
+</symbol>
+
+<symbol id="chr-haru-head-side" viewBox="0 0 200 200">
+  <g stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M144,46 C164,8 204,24 196,72 C190,104 178,126 164,142 C170,110 166,82 144,64 Z" fill="#26262F" />
+    <circle cx="112" cy="104" r="70" fill="#26262F" />
+    <path d="M64,62 C50,78 42,96 40,112 L28,126 Q30,134 40,134 C42,158 58,178 88,180 C116,182 140,170 148,148 C150,128 140,108 120,98 Z" fill="#FFE1CA" />
+    <path d="M38,112 C34,62 70,32 112,34 C146,36 170,56 176,84 C160,90 140,96 124,100 L112,88 L102,102 L92,86 L82,100 L72,84 L60,98 L50,92 Z" fill="#26262F" />
+    <path d="M78,42 Q100,34 122,40" fill="none" stroke="#5A5A6E" stroke-width="5" />
+    <circle cx="132" cy="122" r="12" fill="#FFE1CA" />
+    <path d="M128,116 Q136,122 128,128" fill="none" stroke-width="3" />
+    <ellipse cx="150" cy="52" rx="9" ry="14" transform="rotate(35 150 52)" fill="#FFD23F" />
+    
+    <path d="M56,108 Q64,104 74,107" fill="none" stroke="#26262F" stroke-width="4" />
+    <ellipse cx="66" cy="124" rx="7" ry="12" fill="#26262F" stroke="none" />
+    <circle cx="68" cy="119" r="3" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="78" cy="146" rx="9" ry="5" fill="#FF9AA2" opacity="0.5" stroke="none" />
+    <path d="M50,156 Q56,160 62,155" fill="none" stroke-width="3.5" />
+  </g>
+</symbol>
+
+</defs><g id="bg">
+    <rect id="p08-wall" x="0" y="0" width="800" height="610" fill="#FFF3DC" />
+    <rect x="0" y="0" width="800" height="610" fill="#FFFFFF" opacity="0.35" />
+    <path d="M0,470 L800,470" stroke="#7A6A5E" stroke-width="2.5" opacity="0.25" />
+    <rect id="p08-floor" x="0" y="610" width="800" height="290" fill="#E8C9A0" />
+    <rect x="0" y="610" width="800" height="290" fill="#FFFFFF" opacity="0.25" />
+    <rect x="0" y="596" width="800" height="14" fill="#E6D2A8" stroke="#7A6A5E" stroke-width="2.5" />
+    <path d="M0,610 L800,610" stroke="#7A6A5E" stroke-width="2.5" />
+    <g stroke="#7A6A5E" stroke-width="2" stroke-linecap="round" opacity="0.35" fill="none">
+      <path d="M0,660 L800,660" /><path d="M0,730 L800,730" /><path d="M0,820 L800,820" />
+      <path d="M140,610 L120,660" /><path d="M520,660 L500,730" /><path d="M300,730 L270,820" /><path d="M680,730 L655,820" />
+      <path d="M90,820 L60,900" /><path d="M470,820 L440,900" /><path d="M380,610 L370,660" />
+    </g>
+  </g>
+
+  <g id="mid">
+    
+    <ellipse cx="250" cy="724" rx="120" ry="13" fill="#000000" opacity="0.12" />
+    <ellipse cx="592" cy="712" rx="98" ry="12" fill="#000000" opacity="0.12" />
+  </g>
+
+  <g id="chars">
+    
+    <g id="haru" stroke="#3B2F2F" stroke-linejoin="round" stroke-linecap="round">
+      
+      <path d="M168,622 L250,618 Q330,636 348,676 Q356,714 322,722 L176,722 Q150,704 168,622 Z" fill="#3E4A6B" stroke-width="4.4" />
+      <path d="M232,700 Q280,690 318,700" fill="none" stroke-width="3" />
+      <path d="M272,722 Q272,704 296,704 L330,706 Q344,714 334,724 Z" fill="#FFFFFF" stroke-width="4.4" />
+      
+      <rect x="196" y="496" width="24" height="30" fill="#FFE1CA" stroke-width="4.4" />
+      
+      <path d="M172,518 Q206,506 242,516 L254,566 L252,640 L166,640 Q156,580 172,518 Z" fill="#FAFAFA" stroke-width="4.4" />
+      
+      <path d="M232,540 L254,548 L262,652 L234,652 Z" fill="#6FCFB8" stroke-width="4.4" />
+      <path d="M234,540 L224,516" stroke="#6FCFB8" stroke-width="5" />
+      <path d="M166,596 L256,598" stroke="#3E9C86" stroke-width="6" />
+      
+      <path d="M212,534 L232,604 L312,600" fill="none" stroke-width="24" />
+      <path d="M212,534 L232,604 L312,600" fill="none" stroke="#FFE1CA" stroke-width="15" />
+      <path d="M194,534 Q210,512 232,528 L242,566 Q226,576 206,572 Z" fill="#FAFAFA" stroke-width="4.4" />
+      
+      <g id="p08-book">
+        <path d="M268,566 L268,598 Q300,588 332,596 Q364,588 396,598 L396,566 Q364,556 332,564 Q300,556 268,566 Z" fill="#E86A4F" stroke-width="4" />
+        <path d="M274,562 Q302,548 332,558 L332,592 Q302,582 274,594 Z" fill="#FFFFFF" stroke-width="3.5" />
+        <path d="M332,558 Q362,548 390,562 L390,594 Q362,582 332,592 Z" fill="#FFFFFF" stroke-width="3.5" />
+        <g stroke="#B5A898" stroke-width="2" fill="none">
+          <path d="M284,568 Q302,562 322,566" /><path d="M284,578 Q302,572 322,576" />
+          <path d="M342,566 Q362,562 380,568" /><path d="M342,576 Q362,572 380,578" />
+        </g>
+        <path d="M332,558 L332,592" stroke-width="3" />
+      </g>
+      <circle cx="318" cy="602" r="13" fill="#FFE1CA" stroke-width="4.4" />
+      
+      <g transform="translate(330,320) scale(-1,1)">
+        <use href="#chr-haru-head-side" x="0" y="0" width="220" height="220" />
+        
+        <g transform="scale(1.1)">
+          <path d="M56,111 L78,111 L78,124 Q67,129 56,124 Z" fill="#FFE1CA" stroke="none" />
+          <path d="M55,124 Q66,130 78,123" fill="none" stroke="#26262F" stroke-width="4.5" />
+          <path d="M57,127 L53,131" fill="none" stroke="#26262F" stroke-width="3" />
+        </g>
+      </g>
+    </g>
+
+    
+    <g id="dubu" transform="translate(502,371)">
+      <use href="#chr-dubu-body-stand" x="0" y="150" width="176" height="352" />
+      <use href="#chr-dubu-head-side" x="0" y="0" width="176" height="176" />
+    </g>
+  </g>
+
+  <g id="fx">
+    
+    <path d="M276,458 L540,466" stroke="#3B2F2F" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round" opacity="0.6" />
+    <g transform="translate(404,461)" stroke="#3B2F2F" stroke-width="2.5" stroke-linecap="round" opacity="0.7">
+      <path d="M0,-26 L0,-14" /><path d="M0,14 L0,26" /><path d="M-14,-20 L-8,-12" /><path d="M14,-20 L8,-12" /><path d="M-14,20 L-8,12" /><path d="M14,20 L8,12" />
+    </g>
+  </g>
+
+  <g id="lettering">
+    
+    <ellipse cx="400" cy="125" rx="272" ry="92" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" />
+    <circle cx="292" cy="244" r="10" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round" />
+    <circle cx="266" cy="278" r="6" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="3" stroke-dasharray="2 5" stroke-linecap="round" />
+    <text x="400" y="100" font-size="26" fill="#1E1E1E" text-anchor="middle">
+      <tspan x="400">책에서 봤어.</tspan>
+      <tspan x="400" dy="1.3em">천천히 눈을 깜빡이면</tspan>
+      <tspan x="400" dy="1.3em">'사랑해'라는 뜻…!</tspan>
+    </text>
+  </g>
+</svg>

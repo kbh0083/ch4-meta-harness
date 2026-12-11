@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1100" viewBox="0 0 800 1100" font-family="Apple SD Gothic Neo, Noto Sans KR, Malgun Gothic, sans-serif">
+  <defs>
+    <linearGradient id="p10-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6B27A" />
+      <stop offset="1" stop-color="#E8806A" />
+    </linearGradient>
+    <clipPath id="p10-glass-clip">
+      <path d="M62,80 L338,80 L328,400 L72,400 Z" />
+    </clipPath>
+  <symbol id="prop-feather-toy" viewBox="0 0 200 200">
+  <g stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M10,192 L120,30" stroke-width="12" /><path d="M10,192 L120,30" stroke="#B5835A" stroke-width="6" />
+    <path d="M120,30 Q170,20 160,110" fill="none" stroke-width="2.5" />
+    <path d="M160,110 Q140,150 150,190 Q170,150 160,110 Z" fill="#FF6F86" />
+    <path d="M160,110 Q180,140 194,170 Q190,130 160,110 Z" fill="#FFD23F" />
+    <path d="M160,110 Q130,130 120,160 Q150,140 160,110 Z" fill="#6FCFB8" />
+    <circle cx="160" cy="110" r="6" fill="#E5383B" />
+  </g>
+</symbol>
+
+<symbol id="prop-wall-clock" viewBox="0 0 120 120">
+  <g stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round">
+    <path d="M24,34 L20,4 L48,22 Z M96,34 L100,4 L72,22 Z" fill="#6FCFB8" />
+    <circle cx="60" cy="64" r="50" fill="#6FCFB8" />
+    <circle cx="60" cy="64" r="40" fill="#FFFDF6" />
+    <g stroke-width="4" stroke-linecap="round"><path d="M60,28 L60,34 M60,94 L60,100 M24,64 L30,64 M90,64 L96,64" /></g>
+    <circle cx="60" cy="64" r="4" fill="#3B2F2F" />
+  </g>
+</symbol>
+
+<symbol id="chr-haru-face-sad" viewBox="0 0 200 200">
+  <g stroke="#26262F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M58,100 Q72,98 84,88" /><path d="M116,88 Q128,98 142,100" />
+    <ellipse cx="72" cy="124" rx="10" ry="12" fill="#26262F" stroke="none" />
+    <ellipse cx="128" cy="124" rx="10" ry="12" fill="#26262F" stroke="none" />
+    <circle cx="75" cy="119" r="3.5" fill="#FFFFFF" stroke="none" /><circle cx="131" cy="119" r="3.5" fill="#FFFFFF" stroke="none" />
+    <path d="M62,132 Q72,136 82,132" stroke="#8FD3FF" stroke-width="3" /><path d="M118,132 Q128,136 138,132" stroke="#8FD3FF" stroke-width="3" />
+    <path d="M62,138 Q54,152 60,160 Q68,156 64,138 Z" fill="#8FD3FF" stroke="#4A90C2" stroke-width="2" />
+    <path d="M88,160 Q100,148 112,160" stroke="#3B2F2F" stroke-width="3.5" />
+  </g>
+</symbol>
+
+<symbol id="fx-gloom" viewBox="0 0 200 120">
+  <path d="M30,80 Q10,80 12,62 Q14,44 36,46 Q40,20 70,22 Q90,6 116,18 Q140,8 158,30 Q188,30 188,58 Q192,82 166,82 Z" fill="#6C6F80" stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round" />
+  <g stroke="#6C8FB0" stroke-width="4" stroke-linecap="round"><path d="M50,92 L44,112" /><path d="M90,92 L84,112" /><path d="M130,92 L124,112" /><path d="M166,92 L160,112" /></g>
+</symbol>
+
+<symbol id="prop-cushion" viewBox="0 0 240 80">
+  <g stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round">
+    <ellipse cx="120" cy="44" rx="114" ry="30" fill="#FFD23F" />
+    <ellipse cx="120" cy="38" rx="88" ry="18" fill="#FFE27A" stroke="none" />
+    <circle cx="120" cy="40" r="6" fill="#E8B92A" />
+  </g>
+</symbol>
+
+<symbol id="chr-haru-head-front-droopy" viewBox="0 0 200 200">
+  <g stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M140,46 C176,40 192,70 190,110 C188,140 180,166 170,186 C164,160 160,120 150,84 Z" fill="#26262F" />
+    <circle cx="100" cy="102" r="74" fill="#26262F" />
+    <circle cx="31" cy="120" r="12" fill="#FFE1CA" />
+    <circle cx="169" cy="120" r="12" fill="#FFE1CA" />
+    <circle cx="100" cy="110" r="70" fill="#FFE1CA" />
+    <path d="M28,110 C24,56 60,26 100,26 C140,26 176,56 172,110 C166,96 160,88 152,82 L140,88 L128,70 L114,84 L100,68 L86,84 L72,70 L60,84 L48,80 C40,88 32,98 28,110 Z" fill="#26262F" />
+    
+    <path d="M100,28 Q96,10 108,8" fill="none" />
+    <path d="M30,100 Q14,118 20,140" fill="none" />
+    <ellipse cx="160" cy="62" rx="13" ry="9" transform="rotate(20 160 62)" fill="#FFD23F" />
+  </g>
+</symbol>
+
+</defs>
+
+  <g id="bg">
+    
+    <rect x="0" y="0" width="800" height="472" fill="#F6D2A8" />
+    
+    <rect x="0" y="470" width="800" height="630" fill="#D9A878" />
+    
+    <g stroke="#B98A5E" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7">
+      <path d="M-200,470 L-22,1100 M-100,470 L48,1100 M0,470 L118,1100 M100,470 L189,1100 M200,470 L259,1100 M300,470 L330,1100 M400,470 L400,1100 M500,470 L470,1100 M600,470 L541,1100 M700,470 L611,1100 M800,470 L682,1100 M900,470 L752,1100 M1000,470 L822,1100 M1100,470 L893,1100" />
+      <path d="M-65,620 L28,620 M43,700 L132,700 M-4,880 L77,880 M145,790 L230,790 M172,980 L248,980 M239,880 L319,880 M207,540 L303,540 M303,540 L400,540 M400,1060 L472,1060 M400,790 L485,790 M489,700 L578,700 M481,880 L561,880 M586,620 L679,620 M545,1060 L617,1060 M628,980 L704,980 M655,790 L740,790 M723,880 L804,880" />
+    </g>
+    
+    <rect x="0" y="452" width="800" height="18" fill="#E6D2A8" stroke="#7A6A5E" stroke-width="2.5" />
+    <path d="M0,470 L800,470" stroke="#7A6A5E" stroke-width="2.5" />
+
+    
+    <g id="p10-window" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M40,60 L360,60 L348,420 L52,420 Z" fill="#A97B58" stroke="#7A6A5E" stroke-width="2.5" />
+      <path d="M62,80 L338,80 L328,400 L72,400 Z" fill="url(#p10-sky)" />
+      <g clip-path="url(#p10-glass-clip)">
+        <circle cx="236" cy="318" r="46" fill="#FFE0A0" opacity="0.9" />
+        <path d="M60,402 L60,300 L110,300 L110,330 L150,330 L150,270 L200,270 L200,340 L250,340 L250,290 L292,290 L292,320 L340,320 L340,402 Z" fill="#D7DCE3" opacity="0.55" />
+        <path d="M80,402 L80,350 L130,350 L130,372 L180,372 L180,356 L230,356 L230,380 L280,380 L280,360 L340,360 L340,402 Z" fill="#B5A898" opacity="0.45" />
+        <g stroke="#FFF1D6" stroke-width="2" opacity="0.6"><path d="M90,140 L110,120 M96,170 L134,132" /></g>
+      </g>
+      <path d="M62,80 L338,80 L328,400 L72,400 Z" fill="none" stroke="#7A6A5E" stroke-width="2.5" />
+      
+      <path d="M200,80 L200,400 M67,240 L333,240" stroke="#A97B58" stroke-width="10" />
+      <path d="M200,80 L200,400 M67,240 L333,240" stroke="#7A6A5E" stroke-width="2.5" fill="none" opacity="0.5" />
+      
+      <path d="M30,420 L370,420 L364,436 L36,436 Z" fill="#E6D2A8" stroke="#7A6A5E" stroke-width="2.5" />
+    </g>
+
+    
+    <g id="p10-clock">
+      <use href="#prop-wall-clock" x="560" y="116" width="120" height="120" />
+      <g stroke="#3B2F2F" stroke-linecap="round">
+        <path d="M620,180 L621.2,207" stroke-width="5" />
+        <path d="M620,180 L602,149" stroke-width="3.5" />
+      </g>
+      <circle cx="620" cy="180" r="4" fill="#3B2F2F" />
+    </g>
+    
+    <rect x="470" y="300" width="70" height="56" rx="4" fill="#FFF3DC" stroke="#7A6A5E" stroke-width="2.5" />
+    <g fill="#6FCFB8"><circle cx="505" cy="334" r="9" /><circle cx="493" cy="319" r="4" /><circle cx="503" cy="315" r="4" /><circle cx="513" cy="315" r="4" /><circle cx="521" cy="321" r="4" /></g>
+  </g>
+
+  <g id="mid">
+    
+    <rect x="0" y="470" width="800" height="630" fill="#6B5A8E" opacity="0.16" />
+    
+    <path d="M60,472 L344,472 L250,1100 L-140,1100 Z" fill="#FFB46E" opacity="0.5" />
+    <path d="M190,472 L230,472 L136,1100 L80,1100 Z" fill="#6B5A8E" opacity="0.12" />
+    
+    <use href="#prop-cushion" x="610" y="890" width="130" height="43" />
+    <g transform="rotate(-25 150 880)">
+      <use href="#prop-feather-toy" x="90" y="820" width="120" height="120" />
+    </g>
+    
+    <ellipse cx="400" cy="880" rx="250" ry="150" fill="#4A3E6A" opacity="0.12" />
+    <ellipse cx="400" cy="935" rx="130" ry="26" fill="#000000" opacity="0.12" />
+  </g>
+
+  <g id="chars">
+    
+    <use href="#prop-cushion" x="290" y="870" width="220" height="73" />
+    
+    <g id="haru">
+      
+      <g transform="translate(340,792) scale(0.6)" stroke="#3B2F2F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        
+        <path d="M58,104 Q16,112 18,146 Q22,172 68,172 L132,172 Q178,172 182,146 Q184,112 142,104 Z" fill="#3E4A6B" />
+        <path d="M60,150 Q100,132 142,150" fill="none" />
+        <ellipse cx="80" cy="162" rx="16" ry="10" transform="rotate(-12 80 162)" fill="#FFFFFF" />
+        <ellipse cx="122" cy="156" rx="16" ry="10" transform="rotate(12 122 156)" fill="#FFFFFF" />
+        
+        <rect x="90" y="-6" width="20" height="24" fill="#FFE1CA" />
+        
+        <path d="M66,18 L86,8 Q100,22 114,8 L134,18 L150,58 L138,64 L140,122 L60,122 L62,64 L50,58 Z" fill="#FAFAFA" />
+        
+        <path d="M78,36 L122,36 L124,86 L140,90 L144,138 L56,138 L60,90 L76,86 Z" fill="#6FCFB8" />
+        <path d="M80,36 L88,10 M120,36 L112,10" stroke="#6FCFB8" stroke-width="5" />
+        <path d="M60,90 L140,90" stroke="#3E9C86" stroke-width="5" />
+        <rect x="84" y="102" width="32" height="24" rx="5" fill="#4FB59C" />
+        <g fill="#FFFFFF" stroke="none"><circle cx="100" cy="117" r="5" /><circle cx="92" cy="109" r="2.6" /><circle cx="98" cy="106" r="2.6" /><circle cx="104" cy="106" r="2.6" /><circle cx="109" cy="109" r="2.6" /></g>
+        
+        <path d="M62,26 L44,92 L40,128" fill="none" stroke-width="22" />
+        <path d="M62,26 L44,92 L40,128" fill="none" stroke="#FFE1CA" stroke-width="14" />
+        <path d="M138,26 L156,92 L160,128" fill="none" stroke-width="22" />
+        <path d="M138,26 L156,92 L160,128" fill="none" stroke="#FFE1CA" stroke-width="14" />
+        <path d="M54,20 L66,14 L74,46 L54,52 Z" fill="#FAFAFA" />
+        <path d="M146,20 L134,14 L126,46 L146,52 Z" fill="#FAFAFA" />
+        <circle cx="40" cy="134" r="11" fill="#FFE1CA" />
+        <circle cx="160" cy="134" r="11" fill="#FFE1CA" />
+      </g>
+      
+      <use href="#chr-haru-head-front-droopy" x="340" y="690" width="120" height="120" />
+      <use href="#chr-haru-face-sad" x="340" y="690" width="120" height="120" />
+    </g>
+  </g>
+
+  <g id="fx">
+    
+    <use href="#fx-gloom" x="350" y="608" width="110" height="66" />
+    
+    <g stroke="#6B5A8E" stroke-width="2" stroke-linecap="round" opacity="0.55">
+      <path d="M318,700 L318,770 M300,730 L300,790 M482,700 L482,760 M500,740 L500,800" />
+    </g>
+    
+    <rect x="0" y="0" width="800" height="1100" fill="#FF9A50" opacity="0.12" />
+  </g>
+
+  <g id="lettering">
+    
+    <path d="M526,690 L478,742 L554,698 Z" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="3" stroke-linejoin="round" />
+    <path d="M472,628 C468,582 540,562 625,562 C710,562 782,582 780,624 C778,664 744,690 694,696 C662,700 642,712 612,708 C566,704 524,700 502,686 C482,672 474,652 472,628 Z" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="3" stroke-linejoin="round" />
+    <path d="M530,689 L484,736 L550,697 Z" fill="#FFFFFF" />
+    <text x="625" y="624" font-size="27" fill="#1E1E1E" text-anchor="middle">나는… 고양이<tspan x="625" dy="1.35em">알바 실격이야….</tspan></text>
+  </g>
+</svg>
