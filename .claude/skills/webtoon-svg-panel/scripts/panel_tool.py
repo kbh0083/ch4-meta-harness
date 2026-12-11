@@ -28,7 +28,10 @@ ET.register_namespace("xlink", XLINK_NS)
 
 CANVAS_WIDTH = 800
 REQUIRED_EXPRESSIONS = ["neutral", "happy", "sad", "angry", "surprised", "embarrassed"]
-REQUIRED_PARTS = ["head-front", "head-side", "body-stand"] + [f"face-{e}" for e in REQUIRED_EXPRESSIONS]
+# 정면과 3/4 측면 모두 표정 6종을 요구한다. 콘티의 facing(left/right)을 표정과 함께 지키려면 측면 표정이 필요하다.
+REQUIRED_PARTS = (["head-front", "head-3q", "body-stand"]
+                  + [f"face-{e}" for e in REQUIRED_EXPRESSIONS]
+                  + [f"face3q-{e}" for e in REQUIRED_EXPRESSIONS])
 KOREAN_FONT_HINTS = ["Apple SD Gothic Neo", "Noto Sans KR", "Nanum", "Malgun", "sans-serif"]
 
 HREF_KEYS = ("href", f"{{{XLINK_NS}}}href")

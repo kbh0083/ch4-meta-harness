@@ -90,15 +90,25 @@ for f in _workspace/04_artist_panels/src/p*.svg; do id=$(basename "$f" .svg); \
 
 **실행 모드:** 서브에이전트 위임(한 메시지에서 병렬 호출)
 
-- `Agent(subagent_type: "webtoon-art-director", description: "아트 바이블·캐릭터 라이브러리", prompt: "_workspace/01_writer_script.md를 읽고 아트 바이블과 캐릭터 라이브러리를 만들어라. 주요 인물: {id 목록}")`
-- `Agent(subagent_type: "webtoon-storyboarder", description: "웹툰 콘티 작성", prompt: "_workspace/01_writer_script.md를 읽고 콘티를 작성하라.")`
+두 에이전트는 서로를 보지 못하므로, 둘이 공유해야 할 약속은 메인이 대본에서 뽑아 **두 프롬프트에 똑같이** 넣는다.
+
+1. **인물 등급표**를 대본 등장인물 표에서 만든다.
+   - 전체 세트: 대사가 있거나 클로즈업·감정 연기가 필요한 인물. 필수 심볼 전부, 표정 6종 사용.
+   - 축소 세트: 대사 없이 반복 등장하는 인물(동물, 단역). `head-front`, `head-3q`, `face-`/`face3q-`의 `neutral`·`happy`, `body-stand`만 만들고, 콘티는 이 인물에 `neutral`·`happy`만 쓴다.
+   - 동물처럼 몸 구조가 다른 인물은 `body-stand`가 무엇을 뜻하는지(예: 앉은 고양이) 적는다.
+2. **외형 변화 표**: 대본 「외형 변화」 절을 그대로 붙인다. 아트디렉터는 변형 심볼을, 콘티 작가는 `variant`를 만든다.
+
+- `Agent(subagent_type: "webtoon-art-director", description: "아트 바이블·캐릭터 라이브러리", prompt: "_workspace/01_writer_script.md를 읽고 아트 바이블과 캐릭터 라이브러리를 만들어라.\n{인물 등급표}\n{외형 변화 표}\ncheck-library는 --characters {전체 세트 인물}로 실행하고, 축소 세트 인물은 시트 PNG로 확인하라.")`
+- `Agent(subagent_type: "webtoon-storyboarder", description: "웹툰 콘티 작성", prompt: "_workspace/01_writer_script.md를 읽고 콘티를 작성하라.\n{인물 등급표}\n{외형 변화 표}")`
 
 두 완료 알림을 모두 받은 뒤 메인이 직접 확인한다.
 ```bash
 python3 .claude/skills/webtoon-storyboard/scripts/validate_storyboard.py _workspace/03_storyboard_panels.json
-python3 .claude/skills/webtoon-svg-panel/scripts/panel_tool.py check-library --library _workspace/02_artdir_library.svg --characters {id 목록}
+python3 .claude/skills/webtoon-svg-panel/scripts/panel_tool.py check-library --library _workspace/02_artdir_library.svg --characters {전체 세트 인물}
 ```
-실패하면 해당 에이전트에 오류 내용을 넣어 한 번 다시 호출한다.
+실패하면 해당 에이전트에 오류 내용을 넣어 한 번 다시 호출한다. 콘티 검증의 variant 경고는 대본 「외형 변화」 표와 대조해, 의도되지 않은 끊김이면 콘티 작가에게 고치게 한다.
+
+**이전 화 라이브러리를 재사용할 때**("다음 화"): `check-library`가 실패하면(하네스가 갱신돼 필수 심볼이 늘어난 경우 등) 라이브러리를 새로 만들지 말고 아트디렉터에게 **빠진 심볼만** 추가하게 한다. 기존 심볼 id와 모양을 유지해야 이전 화와 같은 얼굴이 된다.
 
 ### 3단계: 사용자 승인(체크포인트)
 
@@ -173,7 +183,7 @@ python3 .claude/skills/webtoon-svg-panel/scripts/panel_tool.py check-library --l
 ### 정상 흐름
 1. 요청: "고양이 카페에서 일하는 신입 알바생의 첫날을 일상 개그 웹툰으로 만들어줘."
 2. 1단계: 작가가 slug `cat-cafe-first-day`, 인물 `mina`, `boss`, 장면 3개 대본 작성.
-3. 2단계: 아트디렉터(치비 화풍, 심볼 18개)와 콘티 작가(12컷) 병렬 완료, 두 검증 모두 `ok:true`.
+3. 2단계: 아트디렉터(치비 화풍, 전체 세트 2명 × 15개 + 소품)와 콘티 작가(12컷) 병렬 완료, 두 검증 모두 `ok:true`.
 4. 3단계: 요약표와 캐릭터 시트로 승인.
 5. 4단계: 12컷 작화, 3컷이 FIX 1회 후 PASS, 통합 검수 major 1건 보완.
 6. 결과: `output/cat-cafe-first-day/ep01/index.html`, `missing: []`.

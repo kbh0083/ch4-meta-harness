@@ -129,8 +129,20 @@ async function draw(p, prompt, label, phaseName) {
   log(`${label} 에이전트 오류 → 1회 재시도`)
   return agent(prompt + '\n(재시도: 이전 시도가 중단됐다. 원본 파일이 있으면 이어서 작업한다.)', { ...opts, label: `${label}(재시도)` })
 }
+// 판정 일관성 보정: PASS인데 중대 결함이 있거나 점수가 4 미만이면 FIX로 본다.
+// (webtoon-review 스킬의 "점수 4 이상만 PASS" 규칙을 코드로 강제한다. 첫 실행에서 판정이 관대하게 쏠렸다.)
+function normalize(v) {
+  if (!v || v.status !== 'PASS') return v
+  const majors = (v.issues || []).filter(i => i.severity === 'major')
+  if (!majors.length && v.score >= 4) return v
+  const why = majors.length ? `중대 결함 ${majors.length}건` : `점수 ${v.score}`
+  log(`${v.panel_id}: PASS 판정이지만 ${why} → FIX로 보정`)
+  const fallback = (majors.length ? majors : v.issues || []).map(i => `- [${i.category}] ${i.detail}`).join('\n')
+  return { ...v, status: 'FIX', fix_instructions: v.fix_instructions || fallback }
+}
 const review = (p, round, prev, phaseName) =>
   agent(reviewPrompt(p, round, prev), { agentType: 'webtoon-reviewer', label: `검수${round + 1}:${p.id}`, phase: phaseName, schema: VERDICT })
+    .then(normalize)
 
 // 검수 → (FIX/REDO면) 수정 → 재검수를 maxRounds까지 반복
 async function reviewLoop(art, p, maxRounds, phaseName, roundTag) {

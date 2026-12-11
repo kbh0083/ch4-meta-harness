@@ -17,6 +17,14 @@ description: "웹툰 대본을 세로 스크롤 컷 단위의 콘티(컷 크기,
 - **말풍선 수**: 한 컷에 3개 이하. 대사가 많으면 컷을 나눈다.
 - **그리기 쉬운 컷 설계**: 인물 3명 이하, 손을 크게 보여 주는 컷과 복잡한 원근은 피한다. 액션은 결과 컷 + 효과음으로 표현한다.
 
+## 인물 크기는 숫자가 아니라 샷으로 정한다
+
+콘티 작가는 아트디렉터와 동시에 일하므로 아트 바이블(키 비율, 머리:몸 비율)을 볼 수 없다. 따라서 바이블이 정할 값을 숫자로 적지 않는다. 첫 실행에서 콘티의 "전신인데 머리 높이 650", "만수가 머리 하나 더 큰데 머리 높이 280 > 220" 같은 숫자가 샷·바이블과 충돌했고, 작화가마다 다르게 해석했다.
+
+- 인물 크기는 `shot`과 `size`(`small`/`medium`/`large`, 같은 샷 안에서의 상대 강조)로만 표현한다. 작화가는 `webtoon-svg-panel` 스킬의 「샷별 인물 크기」 표와 바이블 키 비율로 실제 크기를 계산한다.
+- 인물 사이 키 차이(누가 더 큰가)는 적지 않는다. 바이블이 정한다.
+- `composition`에는 콘티가 정할 수 있는 것만 숫자로 적는다: 화면 영역(왼쪽 1/3, x 약 200), 바닥선·발끝 높이, 말풍선 영역, 소품 위치, 시선 방향.
+
 ## 산출물
 
 1. `_workspace/03_storyboard_panels.json` — 작화와 검증이 읽는 정본
@@ -46,7 +54,7 @@ description: "웹툰 대본을 세로 스크롤 컷 단위의 콘티(컷 크기,
       "time_of_day": "evening",
       "characters": [
         { "id": "mina", "expression": "surprised", "pose": "우산을 들고 서 있음",
-          "facing": "right", "position": "left-bottom", "size": "small" }
+          "facing": "right", "position": "left-bottom", "size": "small", "variant": "wet" }
       ],
       "action": "미나가 카페 간판을 올려다본다",
       "composition": "카페가 화면 위 2/3, 미나는 왼쪽 아래 작게. 빗줄기 사선",
@@ -73,7 +81,8 @@ description: "웹툰 대본을 세로 스크롤 컷 단위의 콘티(컷 크기,
 | `angle` | `eye`, `high`, `low`, `bird`, `worm`, `dutch` |
 | `characters[].id` | 최상위 `characters`에 있는 id |
 | `characters[].expression` | `neutral`, `happy`, `sad`, `angry`, `surprised`, `embarrassed` 중 하나. 미묘한 감정은 `pose`·`action`에 서술 |
-| `characters[].facing` | `left`, `right`, `front`, `back` |
+| `characters[].facing` | `left`, `right`, `front`, `back`. 인물이 **화면 안에서** 보는 방향. 대화 상대를 보는 인물은 `left`/`right`로 적는다 — 라이브러리의 3/4 측면 표정으로 그려진다 |
+| `characters[].variant` | 선택. 대본 「외형 변화」 표의 상태 이름. 그 상태가 유지되는 **모든** 컷에 빠짐없이 붙인다 |
 | `dialogue[].type` | `speech`, `thought`, `shout`, `whisper`, `narration`, `caption` |
 | `dialogue[].speaker` | 대사·속마음·외침·속삭임이면 인물 id. 내레이션·캡션은 생략 가능 |
 | `setting`, `action`, `composition` | 비워 두지 않는다 |
@@ -95,6 +104,7 @@ python3 .claude/skills/webtoon-storyboard/scripts/validate_storyboard.py _worksp
 - [ ] 같은 샷이 3컷 이상 연속되지 않는다.
 - [ ] 반전 직전에 긴 간격이 있다.
 - [ ] 각 컷의 `composition`만 읽어도 인물 위치와 크기를 정할 수 있다.
+- [ ] 대본 「외형 변화」 표의 상태가 시작 장면부터 끝까지 해당 인물의 모든 컷에 `variant`로 붙어 있다. 작화가는 컷 하나만 보고 그리므로, 한 컷이라도 빠지면 그 컷만 원래 모습으로 돌아간다.
 
 ## 수정 요청을 받았을 때
 

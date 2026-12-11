@@ -70,6 +70,9 @@ def main():
                 errors.append(f"{pid}: 표정 '{c.get('expression')}'은 {sorted(EXPRESSIONS)} 중 하나")
             if c.get("facing", "front") not in FACING:
                 errors.append(f"{pid}: facing '{c.get('facing')}' 허용 안 됨")
+            v = c.get("variant")
+            if v is not None and not re.fullmatch(r"[a-z0-9-]+", str(v)):
+                errors.append(f"{pid}: variant '{v}'는 영문 소문자·숫자·하이픈만 사용")
         for d in p.get("dialogue", []):
             if d.get("type") not in DIALOGUE_TYPES:
                 errors.append(f"{pid}: 대사 유형 '{d.get('type')}' 허용 안 됨")
@@ -79,6 +82,19 @@ def main():
                 warnings.append(f"{pid}: 말풍선 하나에 40자 초과 — 나누기를 검토: '{d.get('text')[:20]}…'")
         if len(p.get("dialogue", [])) > 3:
             warnings.append(f"{pid}: 말풍선 {len(p['dialogue'])}개 — 한 컷 3개 이하 권장")
+
+    # 외형 상태 연속성: 한 번 붙은 variant가 같은 장면 안에서 빠지면 경고한다.
+    # 작화가는 컷 하나만 보고 그리므로, 빠진 컷만 원래 모습으로 돌아간다(첫 실행 p10→p11 사례).
+    last_variant = {}  # (scene, char_id) -> (variant, panel_id)
+    for p in panels:
+        for c in p.get("characters", []):
+            key = (p.get("scene"), c.get("id"))
+            v = c.get("variant")
+            prev = last_variant.get(key)
+            if prev and prev[0] and v != prev[0]:
+                warnings.append(f"{p.get('id')}: {c.get('id')}의 variant가 '{prev[0]}'({prev[1]})에서 "
+                                f"'{v or '없음'}'로 바뀜 — 같은 장면 안의 의도된 변화인지 확인")
+            last_variant[key] = (v, p.get("id"))
 
     if sb.get("panels"):
         total = sum(p.get("height", 0) + p.get("gap_after", 0) for p in panels)

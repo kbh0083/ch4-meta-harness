@@ -48,25 +48,45 @@ description: "웹툰 콘티의 컷 하나를 SVG 코드로 작화하고 말풍�
 
 라이브러리 심볼은 아트 바이블의 좌표 규약을 따른다.
 
-- 머리 `chr-{id}-head-{front|side}`와 표정 `chr-{id}-face-{expr}`: viewBox `0 0 200 200`. 같은 `x, y, width, height`로 겹쳐 놓으면 표정이 정확히 얹힌다.
+- 머리와 표정: viewBox `0 0 200 200`. 같은 `x, y, width, height`로 겹쳐 놓으면 표정이 정확히 얹힌다.
 - 몸 `chr-{id}-body-stand`: viewBox `0 0 200 400`. 머리 상자의 `y + 0.85 × 머리 높이`에 몸 상자의 위쪽을 맞춘다.
 
+**콘티 `facing` → 사용할 심볼.** 방향과 표정을 둘 다 지킨다. 둘 중 하나를 버려야 하는 상황은 라이브러리 결함이므로 `notes`에 보고한다.
+
+| facing | 머리 | 표정 | 배치 |
+| --- | --- | --- | --- |
+| `front` | `head-front` | `face-{expr}` | 그대로 |
+| `left` | `head-3q` | `face3q-{expr}` | 그대로 |
+| `right` | `head-3q` | `face3q-{expr}` | 인물 그룹 전체를 `scale(-1,1)`로 반전 (`head-3q-r`가 있으면 반전 없이 그것을 쓴다) |
+| `back` | `head-back`(있으면) | 없음 | 없으면 `head-front`에 뒷머리를 덧그리고 `notes`에 적는다 |
+
+완전한 옆모습이 필요한 원경·실루엣 컷에만 `head-side`(선택 심볼)를 쓴다.
+
+**콘티 `variant`가 있으면** 머리를 `head-{front|3q}-{variant}`로 바꾼다(몸 변형 `body-stand-{variant}`가 있으면 몸도). 변형 심볼이 라이브러리에 없으면 원본 머리를 쓰고 `notes`에 "variant 심볼 없음"을 적는다. variant가 없는 컷에서 변형 심볼을 임의로 쓰지 않는다. 상태 연속성은 콘티가 정하기 때문이다.
+
 ```xml
-<!-- 미나: 머리 높이 240, 화면 왼쪽, 오른쪽을 봄 -->
+<!-- 미나: 머리 높이 240, 화면 왼쪽, 정면(facing: front) -->
 <g id="mina" transform="translate(120,260)">
   <use href="#chr-mina-body-stand" x="0" y="204" width="240" height="480"/>
   <use href="#chr-mina-head-front" width="240" height="240"/>
   <use href="#chr-mina-face-happy" width="240" height="240"/>
 </g>
-<!-- 좌우 반전: 그룹 전체를 뒤집는다 -->
-<g transform="translate(680,260) scale(-1,1)">…</g>
+<!-- 준호: 화면 오른쪽, 왼쪽(미나 쪽)을 봄(facing: left) — 3/4 측면 그대로 -->
+<g id="junho" transform="translate(440,260)">
+  <use href="#chr-junho-body-stand" x="0" y="204" width="240" height="480"/>
+  <use href="#chr-junho-head-3q" width="240" height="240"/>
+  <use href="#chr-junho-face3q-surprised" width="240" height="240"/>
+</g>
+<!-- facing: right — 같은 3/4 세트를 그룹째 반전. translate x는 반전 후 그룹의 오른쪽 끝 -->
+<g transform="translate(360,260) scale(-1,1)">…</g>
 ```
 
-- `side` 머리는 기본이 왼쪽을 보는 방향이다. 오른쪽을 보게 하려면 그룹을 `scale(-1,1)`로 뒤집는다. 콘티의 `facing`을 반드시 맞춘다.
 - `body-stand`가 아닌 자세(앉기, 달리기, 손짓)는 바이블의 의상 색·비율을 따라 직접 그린다. 머리와 표정은 항상 라이브러리 심볼을 쓴다. 얼굴이 컷마다 달라지는 것이 SVG 웹툰에서 가장 눈에 띄는 결함이기 때문이다.
 - 클로즈업은 머리 심볼을 크게(예: width 600) 놓고 캔버스 밖으로 일부 잘려도 된다. 캐릭터가 누구인지 알아볼 수 있으면 된다.
 
 ## 샷별 인물 크기(머리 높이 기준, 캔버스 폭 800)
+
+인물 크기는 콘티의 `shot`·`size`와 아래 표로 정하고, 인물 사이 크기는 바이블의 키 비율로 맞춘다. 콘티 `composition`에 머리 크기 숫자가 있어도 이 표·바이블과 충돌하면 표·바이블을 따르고 `notes`에 적는다. 크기 기준은 바이블이 정본이기 때문이다.
 
 | shot | 머리 높이 | 비고 |
 | --- | --- | --- |
